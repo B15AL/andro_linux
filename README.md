@@ -7,6 +7,15 @@ Display is handled by **Termux:X11** (software rendering). The desktop boots aut
 
 ---
 
+Before everything here is my rooting guide - 
+
+[Link Text](https://medium.com/@y0k1monk110/rooting-the-realme-3-rmx1825-when-xda-comes-up-empty-you-do-it-yourself-228b901c965f)
+
+Here is the picture - 
+
+![Screenshot of dashboard](.images/pic.jpeg)
+
+
 ## How it works
 
 ```
@@ -174,8 +183,5 @@ bash scripts/set_android_wallpaper.sh ~/Pictures/my-wallpaper.jpg
 - `fr.neamar.kiss` (F-Droid) — KISS Launcher (replaces stuck FallbackHome)
 - `juloo.keyboard2` (F-Droid) — Unexpected Keyboard
 
----
 
-## License
 
-MIT
