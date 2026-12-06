@@ -13,7 +13,7 @@ Before everything here is my rooting guide -
 
 Here is the picture - 
 
-![Screenshot of dashboard](.images/pic.jpeg)
+![Screenshot of dashboard](./images/pic.jpeg)
 
 
 ## How it works
