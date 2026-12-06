@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Onboard
+Comment=Lightweight on-screen keyboard for X11
+Exec=onboard
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true

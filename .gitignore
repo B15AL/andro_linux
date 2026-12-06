@@ -1,0 +1,9 @@
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary wallpaper pushes
+wallpaper_tmp*

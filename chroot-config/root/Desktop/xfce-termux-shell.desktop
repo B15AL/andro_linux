@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Termux Shell
+Comment=Open Android Termux Shell over loopback SSH
+Exec=xfce4-terminal -T "Termux" -e "ssh -o StrictHostKeyChecking=no -p 8022 u0_a195@127.0.0.1"
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;
